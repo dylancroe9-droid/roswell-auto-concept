@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Roswell Auto Center | Design concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14171b;--ink2:#20252c;--red:#c22b1e;--red-d:#9b1f14;--cream:#f6f4f0;--line:#e3ded5;--mute:#5d646e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.04}
+h1{font-size:clamp(3rem,7vw,5.4rem);font-weight:800;text-transform:uppercase}
+h2{font-size:clamp(2.1rem,4vw,3.1rem);font-weight:700;text-transform:uppercase}
+h3{font-size:1.5rem;font-weight:700}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.kicker{font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;margin-bottom:10px}
+.lead{color:var(--mute);max-width:58ch;margin-top:14px}
+.ribbon{background:#ffd54a;color:#221c00;text-align:center;font-size:.82rem;font-weight:600;padding:6px 14px}
+header{position:sticky;top:0;z-index:20;background:rgba(20,23,27,.97);color:#fff;border-bottom:3px solid var(--red)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:'Barlow Condensed';font-weight:800;font-size:1.5rem;text-transform:uppercase;line-height:.95}
+.logo svg{width:40px;height:40px;flex:none}
+.logo small{display:block;font:600 .68rem Barlow,sans-serif;letter-spacing:.2em;color:#aeb4bd;margin-top:3px}
+nav{display:flex;gap:28px;font-weight:500}
+nav a{text-decoration:none;color:#c9ced6}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border-radius:4px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 1rem Barlow,sans-serif;transition:background .15s,border-color .15s}
+.btn svg{width:18px;height:18px}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:rgba(255,255,255,.32);color:#fff}
+.btn-line:hover{border-color:#fff}
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(194,43,30,.28),transparent 70%),linear-gradient(160deg,#111418,#232930);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:76px 0 80px}
+.hero h1 em{font-style:normal;color:#ff5a4a}
+.hero p{color:#c6ccd4;font-size:1.15rem;max-width:46ch;margin:18px 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.open{margin-top:22px;font-size:.95rem;color:#aeb4bd}
+.open b{color:#fff;font-weight:600}
+.shot{position:relative;border-radius:8px;overflow:visible}
+.crop{overflow:hidden;border-radius:8px;aspect-ratio:546/358}
+.crop img{width:103%;max-width:none;margin:-1.2% 0 0 -1.5%}
+.shot .crop{box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.flag{position:absolute;left:-18px;bottom:-22px;background:var(--red);padding:14px 20px;border-radius:4px;font-family:'Barlow Condensed';text-transform:uppercase;font-weight:700;font-size:1.25rem;line-height:1.1;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.flag span{display:block;font:600 .68rem Barlow,sans-serif;letter-spacing:.18em;opacity:.85}
+.stats{background:var(--red);color:#fff}
+.stats ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.stats li{padding:24px 16px;text-align:center;border-left:1px solid rgba(255,255,255,.22)}
+.stats li:first-child{border-left:0}
+.stats b{display:block;font-family:'Barlow Condensed';font-size:2.3rem;font-weight:800;line-height:1}
+.stats span{font-size:.92rem;opacity:.92}
+section{padding:88px 0}
+.cream{background:var(--cream)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px 26px;border-top:4px solid var(--ink)}
+.card:hover{border-top-color:var(--red)}
+.card svg{width:34px;height:34px;stroke:var(--red);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.card p{color:var(--mute);font-size:.98rem;margin-top:6px}
+.note{margin-top:28px;font-weight:600}
+.lane{background:var(--ink);color:#fff}
+.lane .lead{color:#b9c0c9}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:26px 0}
+.checks li{position:relative;padding-left:28px}
+.checks li:before{content:"";position:absolute;left:2px;top:.42em;width:12px;height:6px;border:solid #ff5a4a;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.every{border:1px solid #39404a;border-radius:8px;padding:18px 20px;color:#c6ccd4;font-size:.98rem}
+.every b{color:#fff}
+.awards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.award{border:1px solid var(--line);background:#fff;border-radius:8px;padding:26px 20px;text-align:center}
+.award b{display:block;font-family:'Barlow Condensed';font-size:1.45rem;text-transform:uppercase;line-height:1.1}
+.award span{display:block;color:var(--mute);font-size:.9rem;margin-top:8px}
+blockquote{margin:52px auto 0;max-width:720px;text-align:center;font-family:'Barlow Condensed';font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:600;line-height:1.15}
+blockquote cite{display:block;font:600 .85rem Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-top:16px}
+.stack{display:grid;gap:16px}
+.stack figure{position:relative}
+.stack img{width:100%;aspect-ratio:400/267;object-fit:cover}
+.stack .small img{aspect-ratio:400/190}
+figcaption{position:absolute;left:12px;bottom:12px;background:rgba(17,20,24,.85);color:#fff;font-size:.82rem;font-weight:600;padding:4px 10px;border-radius:3px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:32px;list-style:none}
+.chips li{border:1px solid var(--line);background:#fff;border-radius:40px;padding:7px 16px;font-weight:500;font-size:.95rem}
+.visit{background:var(--ink2);color:#fff}
+.visit .split{align-items:start}
+.info{margin-top:28px;display:grid;gap:20px}
+.info div b{display:block;font-family:'Barlow Condensed';text-transform:uppercase;font-size:1.15rem;letter-spacing:.06em;color:#ff6d5e}
+.info div{color:#d5d9df}
+form{background:#fff;color:var(--ink);border-radius:8px;padding:30px;display:grid;gap:14px}
+form h3{margin-bottom:2px}
+label{font-weight:600;font-size:.88rem;display:grid;gap:5px}
+input,textarea{font:400 1rem Barlow,sans-serif;padding:12px 13px;border:1px solid #cfc9be;border-radius:4px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--red);outline-offset:1px;border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sent{display:none;background:#fff4d1;border:1px solid #efd98c;border-radius:4px;padding:12px 14px;font-size:.93rem}
+footer{background:#0d0f12;color:#8f969f;font-size:.9rem;padding:34px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.split{grid-template-columns:1fr;gap:44px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .awards{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:62px 0}
+  .bar .btn{display:none}
+  .hero-grid{padding:48px 0 62px}
+  .flag{left:12px;bottom:-24px}
+  .stats ul{grid-template-columns:1fr 1fr}
+  .stats li{border-left:0;border-top:1px solid rgba(255,255,255,.18)}
+  .grid3,.awards,.checks,.two{grid-template-columns:1fr}
+  footer{padding-bottom:100px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+  .callbar .btn{flex:1}
+  .callbar .btn-line{color:var(--ink);border-color:var(--ink)}
+  .callbar{padding:13px 10px}
+  .callbar .btn{flex:0 0 auto;width:100%;padding-left:6px;padding-right:6px;white-space:nowrap}
+  .callbar .btn-line{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Design concept for Roswell Auto Center by Dylan Roe, <a href="tel:+14042451926">(404) 245-1926</a>. Not their official website.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#c22b1e"/><path d="M9 24v-4l3.2-7h15.6l3.2 7v4H9zm3.5-5h15l-1.9-4H14.4l-1.9 4zM11 25h4v3h-4zm14 0h4v3h-4z" fill="#fff"/></svg>
+      <span>Roswell Auto Center<small>ROSWELL, GEORGIA</small></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#quick">Oil &amp; Emissions</a>
+      <a href="#why">Why Us</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+17709921962">(770) 992-1962</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker" style="color:#ff7a6c">10700 Alpharetta Highway</p>
+      <h1>Honest auto repair. <em>Guaranteed.</em></h1>
+      <p>Roswell's independent service center for over 30 years. Domestic and foreign, from a quick oil change to a full transmission job.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="tel:+17709921962">Call (770) 992-1962</a>
+        <a class="btn btn-line" href="#visit">Request an appointment</a>
+      </div>
+      <p class="open"><b>Mon to Fri</b> 8 to 5 &nbsp;|&nbsp; <b>Saturday</b> 8 to 3, Quick Lube Center</p>
+    </div>
+    <div class="shot">
+      <div class="crop"><img src="img/561_roswellautocenter_feature3.jpg" alt="Roswell Auto Center shop and road sign on Alpharetta Highway"></div>
+      <div class="flag"><span>VOTED</span>Best Auto Repair<br>in North Fulton</div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <ul class="wrap">
+    <li><b>20</b><span>service bays</span></li>
+    <li><b>9</b><span>technicians</span></li>
+    <li><b>ASE</b><span>certified, over half Master Techs</span></li>
+    <li><b>30+</b><span>years in Roswell</span></li>
+  </ul>
+</div>
+
+<section id="services" class="cream">
+  <div class="wrap">
+    <p class="kicker">Full service repair</p>
+    <h2>Whatever your car needs</h2>
+    <p class="lead">Certified in all automotive repair classifications, with testing equipment for the problems that are hard to diagnose.</p>
+    <div class="grid3">
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M4 10h3V8h3V6h5v2h2l3 3h1v7h-3l-2 2H9l-3-3H4z"/><path d="M8 4h6"/></svg><h3>Engine &amp; performance</h3><p>Diagnostics, tune-ups and engine repair, plus exhaust work.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v10M12 7v10M18 7v5H6"/></svg><h3>Transmission &amp; drivetrain</h3><p>Automatic and manual transmissions, drive shafts, flywheels, wheel bearings, CV joints and boots.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M19 6a9 9 0 0 1 0 12"/></svg><h3>Brakes, steering &amp; suspension</h3><p>Brake work and front-to-back repairs so your car stops and tracks the way it should.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Electrical &amp; electronics</h3><p>Diagnosis and repair of electrical and electronic systems.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9 3.5 12 6l3-2.500M9 20.5l3-2.5 3 2.5"/></svg><h3>Heating &amp; air</h3><p>A/C service and heating repair, ready for a Georgia summer.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2"/><path d="M9 2h6v4H9zM8 12h8M8 16h5"/></svg><h3>Factory maintenance</h3><p>15K, 30K, 60K and 90K services, lube and oil.</p></article>
+    </div>
+    <p class="note">65 or older? Ask about the senior discount. First visit? Ask about new customer coupons.</p>
+  </div>
+</section>
+
+<section id="quick" class="lane">
+  <div class="wrap split">
+    <div>
+      <p class="kicker" style="color:#ff7a6c">Drive-thru service</p>
+      <h2>Quick oil change and Georgia emissions</h2>
+      <p class="lead">A state authorized emissions facility testing all model years. If your car does not pass, the repairs can be done right here.</p>
+      <ul class="checks">
+        <li>Oil changes</li><li>Emissions testing</li><li>Tire rotation</li><li>Trip-ready checks</li>
+      </ul>
+      <div class="every"><b>Included with every quick service:</b> we vacuum your car, check all fluids and tire pressure, and clean your windshield.</div>
+    </div>
+    <div class="crop"><img src="img/561_roswellautocenter_feature2.jpg" alt="Roswell Auto Center sign at 10700 Alpharetta Highway"></div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <p class="kicker">Recognized by our neighbors</p>
+    <h2>Why Roswell comes back</h2>
+    <div class="awards">
+      <div class="award"><b>Best Auto Repair</b><span>Voted by customers in North Fulton</span></div>
+      <div class="award"><b>Best Auto Repair</b><span>Atlanta Magazine</span></div>
+      <div class="award"><b>Super Service Award</b><span>Angie's List, auto repair</span></div>
+      <div class="award"><b>Best of the Best</b><span>Television award winner</span></div>
+    </div>
+    <blockquote>"This is where you need to go -- they can be trusted."<cite>Mrs. George Hill, customer</cite></blockquote>
+  </div>
+</section>
+
+<section class="cream">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">While you wait</p>
+      <h2>Wait somewhere comfortable</h2>
+      <ul class="checks" style="color:var(--ink)">
+        <li>Free Wi-Fi</li><li>Climate controlled lounge</li><li>Children's play area</li><li>Shaded garden gazebo</li><li>Car rental available</li><li>24 hour wrecker service</li>
+      </ul>
+      <p class="lead">Broke down after hours? Call United Towing at <a href="tel:+17707510581"><b>(770) 751-0581</b></a>.</p>
+    </div>
+    <div class="stack">
+      <figure><img src="img/400_waitingarea2.gif" alt="Customer waiting room at Roswell Auto Center"><figcaption>Waiting lounge</figcaption></figure>
+      <figure class="small"><img src="img/210_Gazebo.jpg" alt="Garden gazebo outside the shop"><figcaption>The gazebo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Domestic and foreign</p>
+    <h2>We work on your make</h2>
+    <ul class="chips">
+      <li>Acura</li><li>Audi</li><li>BMW</li><li>Chrysler</li><li>Ford</li><li>GM</li><li>Honda</li><li>Infiniti</li><li>Isuzu</li><li>Jaguar</li><li>Kia</li><li>Land Rover</li><li>Lexus</li><li>Mazda</li><li>Mercedes</li><li>Mitsubishi</li><li>Nissan</li><li>Porsche</li><li>Saab</li><li>Subaru</li><li>Suzuki</li><li>Toyota</li><li>Volkswagen</li><li>Volvo</li>
+    </ul>
+    <p class="lead">We recycle replaced steel parts, used oil, antifreeze and freon.</p>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap split">
+    <div>
+      <p class="kicker" style="color:#ff7a6c">Visit</p>
+      <h2>Bring it by</h2>
+      <div class="info">
+        <div><b>Address</b>10700 Alpharetta Highway, Roswell, GA 30076</div>
+        <div><b>Hours</b>Monday to Friday, 8:00 to 5:00<br>Saturday, 8:00 to 3:00 (Quick Lube Center)</div>
+        <div><b>Phone</b><a href="tel:+17709921962">(770) 992-1962</a></div>
+      </div>
+      <div class="actions" style="margin-top:28px">
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=10700+Alpharetta+Highway%2C+Roswell%2C+GA+30076" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <form id="appt">
+      <h3>Request an appointment</h3>
+      <div class="two">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>Year, make and model<input name="car" placeholder="2018 Honda Accord"></label>
+      <label>What is it doing?<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-red" type="submit">Send request</button>
+      <p class="sent" role="status">This is a design preview, so nothing was sent. On the live site this goes straight to the shop.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Roswell Auto Center, 10700 Alpharetta Highway, Roswell, GA 30076</span>
+    <span>Design concept, not the official website.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+17709921962">Call now</a>
+  <a class="btn btn-line" href="#visit">Book</a>
+</div>
+
+<script>
+document.getElementById('appt').addEventListener('submit', e => {
+  e.preventDefault();
+  e.target.querySelector('.sent').style.display = 'block';
+});
+</script>
+</body>
+</html>
